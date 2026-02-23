@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quest Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Loading your quest...</p>
+    </div>
+
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <div id="hud">
+        <h3>📊 Window Info</h3>
+        <p>Width: <span id="window-width">0</span>px</p>
+        <p>Height: <span id="window-height">0</span>px</p>
+        <p>Device: <span id="device-label" class="device-label">Desktop</span></p>
+    </div>
+
+    <div id="boss-warning">⚠️ Boss Approaching!</div>
+
+    <section id="hero" class="section unlocked">
+        <h1>⚔️ Start Quest</h1>
+        <p>Begin your epic adventure!</p>
+        <div class="scroll-indicator">⬇️ Scroll to begin</div>
+    </section>
+
+    <section id="level1" class="section level locked" data-threshold="0.15">
+        <div class="level-icon">🏰</div>
+        <h2>Level 1: The Castle</h2>
+        <p>Enter the ancient castle and discover its secrets. Many adventurers have entered, but few have returned.</p>
+    </section>
+
+    <section id="level2" class="section level locked" data-threshold="0.30">
+        <div class="level-icon">🌲</div>
+        <h2>Level 2: The Forest</h2>
+        <p>Navigate through the mystical forest filled with magical creatures and hidden paths.</p>
+    </section>
+
+    <section id="level3" class="section level locked" data-threshold="0.45">
+        <div class="level-icon">🏔️</div>
+        <h2>Level 3: The Mountains</h2>
+        <p>Climb the treacherous mountains where the air is thin and danger lurks at every corner.</p>
+    </section>
+
+    <section id="level4" class="section level locked" data-threshold="0.60">
+        <div class="level-icon">🌊</div>
+        <h2>Level 4: The Ocean</h2>
+        <p>Sail across the stormy seas to reach the legendary island of the ancients.</p>
+    </section>
+
+    <section id="level5" class="section level locked" data-threshold="0.75">
+        <div class="level-icon">🔥</div>
+        <h2>Level 5: The Volcano</h2>
+        <p>Descend into the heart of the volcano to face the trials of fire and brimstone.</p>
+    </section>
+
+    <section id="boss-section" class="section locked" data-threshold="0.90">
+        <div class="boss-icon">🐉</div>
+        <h2>👹 Final Boss</h2>
+        <p>The ultimate challenge awaits! Defeat the dragon and claim your victory!</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
